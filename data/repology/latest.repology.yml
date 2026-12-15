@@ -1,3 +1,36 @@
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: aichat
+  binname: aichat
+  visiblename: aichat
+  version: 0.30.0
+  origversion: 0.30.0-4
+  status: newest
+  summary: All-in-one AI CLI tool featuring Chat-REPL, Shell Assistant, RAG, AI tools & agents
+  licenses:
+    - MIT OR Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: aichat
+  binname: aichat
+  visiblename: aichat
+  version: 0.30.0
+  origversion: 0.30.0-4
+  status: newest
+  summary: All-in-one AI CLI tool featuring Chat-REPL, Shell Assistant, RAG, AI tools & agents
+  licenses:
+    - MIT OR Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: aichat
+  binname: aichat
+  visiblename: aichat
+  version: 0.30.0
+  origversion: 0.30.0-4
+  status: newest
+  summary: All-in-one AI CLI tool featuring Chat-REPL, Shell Assistant, RAG, AI tools & agents
+  licenses:
+    - MIT OR Apache-2.0
 - repo: alt_p11
   srcname: aichat
   binnames:
@@ -71,7 +104,7 @@
   binname: aichat
   visiblename: misc/aichat
   version: 0.30.0
-  origversion: 0.30.0_11
+  origversion: 0.30.0_12
   status: newest
   summary: Using ChatGPT/GPT-3.5/GPT-4 in the terminal
   maintainers:
@@ -145,39 +178,6 @@
     - Apache-2
   categories:
     - textproc
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: aichat
-  binname: aichat
-  visiblename: aichat
-  version: 0.30.0
-  origversion: 0.30.0-4
-  status: newest
-  summary: All-in-one AI CLI tool featuring Chat-REPL, Shell Assistant, RAG, AI tools & agents
-  licenses:
-    - MIT OR Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: aichat
-  binname: aichat
-  visiblename: aichat
-  version: 0.30.0
-  origversion: 0.30.0-4
-  status: newest
-  summary: All-in-one AI CLI tool featuring Chat-REPL, Shell Assistant, RAG, AI tools & agents
-  licenses:
-    - MIT OR Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: aichat
-  binname: aichat
-  visiblename: aichat
-  version: 0.30.0
-  origversion: 0.30.0-4
-  status: newest
-  summary: All-in-one AI CLI tool featuring Chat-REPL, Shell Assistant, RAG, AI tools & agents
-  licenses:
-    - MIT OR Apache-2.0
 - repo: msys2_clang64
   srcname: mingw-w64-aichat
   binname: mingw-w64-clang-x86_64-aichat
