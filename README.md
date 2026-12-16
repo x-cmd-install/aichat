@@ -37,7 +37,7 @@ Total: **18,309** lines of code across **56** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 10,660 · **Forks**: 767 · **Open issues**: 672 · **Contributors**: 35
+- **Stars**: 10,660 · **Forks**: 764 · **Open issues**: 672 · **Contributors**: 35
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **18,309** lines of code across **56** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 4 | 1 | 3 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 4 | 1 | 5 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 4 | 1 | 7 | 0 |
-| last180d | 2026-06-18 | 0 | 0 | 15 | 1 | 15 | 0 |
-| 360d | 2025-12-20 | 0 | 0 | 44 | 6 | 43 | 3 |
-| last720d | 2024-12-25 | 5 | 108 | 55 | 226 | 58 | 145 |
+| 30d | 2026-11-16 | 0 | 0 | 4 | 1 | 3 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 4 | 1 | 5 | 0 |
+| 90d | 2026-09-17 | 0 | 0 | 4 | 1 | 7 | 0 |
+| last180d | 2026-06-19 | 0 | 0 | 15 | 1 | 15 | 0 |
+| 360d | 2025-12-21 | 0 | 0 | 44 | 6 | 43 | 3 |
+| last720d | 2024-12-26 | 5 | 107 | 55 | 226 | 58 | 145 |
 
 ## Release assets
 
@@ -69,16 +69,6 @@ Total: **18,309** lines of code across **56** files in the top 5 languages.
 | [aichat-v0.30.0-x86_64-pc-windows-msvc.zip](https://github.com/sigoden/aichat/releases/download/v0.30.0/aichat-v0.30.0-x86_64-pc-windows-msvc.zip) | 5.0 MiB | `native/win/x64` |
 | [aichat-v0.30.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/sigoden/aichat/releases/download/v0.30.0/aichat-v0.30.0-x86_64-unknown-linux-musl.tar.gz) | 5.5 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **28** distros on [repology.org](https://repology.org/project/aichat). **23** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.30.0` | ✅ latest |
-| Homebrew | `0.30.0` | ✅ latest |
-| Nix unstable | `0.30.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for aichat lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `aichat` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +78,4 @@ Install metadata for aichat lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:36:18Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:13:10Z._

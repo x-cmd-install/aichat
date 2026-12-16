@@ -37,7 +37,7 @@ x install aichat
 
 ## 流行度
 
-- **Star**: 10,660 · **Fork**: 767 · **开放 issue**: 672 · **贡献者**: 35
+- **Star**: 10,660 · **Fork**: 764 · **开放 issue**: 672 · **贡献者**: 35
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install aichat
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 4 | 1 | 3 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 4 | 1 | 5 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 4 | 1 | 7 | 0 |
-| last180d | 2026-06-18 | 0 | 0 | 15 | 1 | 15 | 0 |
-| 360d | 2025-12-20 | 0 | 0 | 44 | 6 | 43 | 3 |
-| last720d | 2024-12-25 | 5 | 108 | 55 | 226 | 58 | 145 |
+| 30d | 2026-11-16 | 0 | 0 | 4 | 1 | 3 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 4 | 1 | 5 | 0 |
+| 90d | 2026-09-17 | 0 | 0 | 4 | 1 | 7 | 0 |
+| last180d | 2026-06-19 | 0 | 0 | 15 | 1 | 15 | 0 |
+| 360d | 2025-12-21 | 0 | 0 | 44 | 6 | 43 | 3 |
+| last720d | 2024-12-26 | 5 | 107 | 55 | 226 | 58 | 145 |
 
 ## Release 资产
 
@@ -69,16 +69,6 @@ x install aichat
 | [aichat-v0.30.0-x86_64-pc-windows-msvc.zip](https://github.com/sigoden/aichat/releases/download/v0.30.0/aichat-v0.30.0-x86_64-pc-windows-msvc.zip) | 5.0 MiB | `native/win/x64` |
 | [aichat-v0.30.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/sigoden/aichat/releases/download/v0.30.0/aichat-v0.30.0-x86_64-unknown-linux-musl.tar.gz) | 5.5 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/aichat) 上共有 **28** 个发行版报告此项目。**23** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.30.0` | ✅ latest |
-| Homebrew | `0.30.0` | ✅ latest |
-| Nix unstable | `0.30.0` | ✅ latest |
-
 ## 改进这些数据
 
 aichat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `aichat` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -88,4 +78,4 @@ aichat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T19:36:19Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T13:13:11Z._
