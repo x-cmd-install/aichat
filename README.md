@@ -37,7 +37,7 @@ Total: **18,309** lines of code across **56** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 10,660 · **Forks**: 764 · **Open issues**: 672 · **Contributors**: 35
+- **Stars**: 10,664 · **Forks**: 768 · **Open issues**: 672 · **Contributors**: 35
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **18,309** lines of code across **56** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 4 | 1 | 3 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 4 | 1 | 5 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 4 | 1 | 7 | 0 |
-| last180d | 2026-06-19 | 0 | 0 | 15 | 1 | 15 | 0 |
-| 360d | 2025-12-21 | 0 | 0 | 44 | 6 | 43 | 3 |
-| last720d | 2024-12-26 | 5 | 107 | 55 | 226 | 58 | 145 |
+| 30d | 2026-11-17 | 0 | 0 | 4 | 1 | 3 | 0 |
+| last60d | 2026-10-18 | 0 | 0 | 4 | 1 | 5 | 0 |
+| 90d | 2026-09-18 | 0 | 0 | 4 | 1 | 7 | 0 |
+| last180d | 2026-06-20 | 0 | 0 | 14 | 1 | 15 | 0 |
+| 360d | 2025-12-22 | 0 | 0 | 44 | 6 | 43 | 3 |
+| last720d | 2024-12-27 | 5 | 107 | 55 | 226 | 58 | 144 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for aichat lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:13:10Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:26:39Z._
