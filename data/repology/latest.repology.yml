@@ -1,36 +1,14 @@
-- repo: manjaro_stable
-  subrepo: extra
+- repo: nix_stable_24_11
   srcname: aichat
-  binname: aichat
   visiblename: aichat
-  version: 0.30.0
-  origversion: 0.30.0-4
-  status: newest
-  summary: All-in-one AI CLI tool featuring Chat-REPL, Shell Assistant, RAG, AI tools & agents
+  version: 0.23.0
+  origversion: null
+  status: outdated
+  summary: Use GPT-4(V), Gemini, LocalAI, Ollama and other LLMs in the terminal
+  maintainers:
+    - matt@dominey.io
   licenses:
-    - MIT OR Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: aichat
-  binname: aichat
-  visiblename: aichat
-  version: 0.30.0
-  origversion: 0.30.0-4
-  status: newest
-  summary: All-in-one AI CLI tool featuring Chat-REPL, Shell Assistant, RAG, AI tools & agents
-  licenses:
-    - MIT OR Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: aichat
-  binname: aichat
-  visiblename: aichat
-  version: 0.30.0
-  origversion: 0.30.0-4
-  status: newest
-  summary: All-in-one AI CLI tool featuring Chat-REPL, Shell Assistant, RAG, AI tools & agents
-  licenses:
-    - MIT OR Apache-2.0
+    - MIT
 - repo: alt_p11
   srcname: aichat
   binnames:
@@ -111,6 +89,17 @@
     - yuri@freebsd.org
   categories:
     - misc
+- repo: nix_stable_25_05
+  srcname: aichat
+  visiblename: aichat
+  version: 0.29.0
+  origversion: null
+  status: outdated
+  summary: Use GPT-4(V), Gemini, LocalAI, Ollama and other LLMs in the terminal
+  maintainers:
+    - matt@dominey.io
+  licenses:
+    - MIT
 - repo: gentoo_ovl_guru
   srcname: sci-ml/aichat
   visiblename: sci-ml/aichat
@@ -178,6 +167,39 @@
     - Apache-2
   categories:
     - textproc
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: aichat
+  binname: aichat
+  visiblename: aichat
+  version: 0.30.0
+  origversion: 0.30.0-4
+  status: newest
+  summary: All-in-one AI CLI tool featuring Chat-REPL, Shell Assistant, RAG, AI tools & agents
+  licenses:
+    - MIT OR Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: aichat
+  binname: aichat
+  visiblename: aichat
+  version: 0.30.0
+  origversion: 0.30.0-4
+  status: newest
+  summary: All-in-one AI CLI tool featuring Chat-REPL, Shell Assistant, RAG, AI tools & agents
+  licenses:
+    - MIT OR Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: aichat
+  binname: aichat
+  visiblename: aichat
+  version: 0.30.0
+  origversion: 0.30.0-4
+  status: newest
+  summary: All-in-one AI CLI tool featuring Chat-REPL, Shell Assistant, RAG, AI tools & agents
+  licenses:
+    - MIT OR Apache-2.0
 - repo: msys2_clang64
   srcname: mingw-w64-aichat
   binname: mingw-w64-clang-x86_64-aichat
@@ -212,28 +234,6 @@
   srcname: aichat
   visiblename: aichat
   version: 0.17.0
-  origversion: null
-  status: outdated
-  summary: Use GPT-4(V), Gemini, LocalAI, Ollama and other LLMs in the terminal
-  maintainers:
-    - matt@dominey.io
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: aichat
-  visiblename: aichat
-  version: 0.23.0
-  origversion: null
-  status: outdated
-  summary: Use GPT-4(V), Gemini, LocalAI, Ollama and other LLMs in the terminal
-  maintainers:
-    - matt@dominey.io
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: aichat
-  visiblename: aichat
-  version: 0.29.0
   origversion: null
   status: outdated
   summary: Use GPT-4(V), Gemini, LocalAI, Ollama and other LLMs in the terminal
@@ -319,3 +319,16 @@
   summary: A powerful chatgpt cli
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: aichat-git
+  binname: aichat-git
+  visiblename: aichat-git
+  version: 0.30.0.r25.g4ddc28d
+  origversion: 0.30.0.r25.g4ddc28d-1
+  status: rolling
+  summary: Using ChatGPT/GPT-3.5/GPT-4 in the terminal
+  maintainers:
+    - blackwell@aur
+  licenses:
+    - Apache
+    - MIT
